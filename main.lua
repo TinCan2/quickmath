@@ -30,9 +30,8 @@ function fetchPhraseStart(cur)
 
 	for i = (curPos-1),0,-1 do
 		currentRune = cur:RuneUnder(i)
-		local isNum = 48<=currentRune and currentRune<=57
 		if currentRune==94 or currentRune==95 then return buffer.Loc(i, cur.Loc.Y)
-		elseif currentRune<45 or currentRune>127 or isNum then return buffer.Loc(i+1, cur.Loc.Y)
+		elseif currentRune<45 or currentRune>127 then return buffer.Loc(i+1, cur.Loc.Y)
 		end
 	end
 
