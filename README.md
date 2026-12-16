@@ -1,5 +1,5 @@
 # quickmath
-This is a plugin for [micro](https://github.com/micro-editor/micro) text editor that translates text into Unicode mathematical characters. Inspired heavily by the [jlabbrev](https://github.com/masflam/jlabbrev/tree/master) plugin but geared more towards general mathematical input and not specifically aimed at julia code. This plugin also drops the requirement for the character `\` beginning mathematical input. The symbol list will be expanded as needed.
+This is a plugin for [micro](https://github.com/micro-editor/micro) text editor that translates text into Unicode mathematical characters. Inspired heavily by the [jlabbrev](https://github.com/masflam/jlabbrev/tree/master) plugin but geared more towards general mathematical input and not specifically aimed at julia code... This plugin also drops the requirement for the character `\` beginning mathematical input. The symbol list will be expanded as needed.
 
 <div align="center">
   <video src="https://github.com/user-attachments/assets/62d4e131-8280-4e2c-b8d5-b951466af1eb" controls width="640"></video>
