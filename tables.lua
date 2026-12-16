@@ -216,9 +216,6 @@ tables.symbols = {
 	["in"] = '∈',
 	["nin"] = '∉',
 
-	["forall"] = '∀',
-	["exists"] = '∃',
-
 	["AA"] = '𝔸',
 	["BB"] = '𝔹',
 	["CC"] = 'ℂ',
@@ -246,7 +243,13 @@ tables.symbols = {
 	["YY"] = '𝕐',
 	["ZZ"] = 'ℤ',
 
-	["infty"] = '∞'
+	["infty"] = '∞',
+
+	["forall"] = '∀',
+	["exists"] = '∃',
+	["not"] = '¬',
+	["and"] = '∧',
+	["or"] = '∨'
 }
 
 return tables
