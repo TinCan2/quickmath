@@ -1,3 +1,6 @@
 [{
-	"Name": "quickmath"
+	"Name": "quickmath",
+	"Description": "Quick mathematical input",
+	"Website": "https://github.com/TinCan2/quickmath",
+	"Tags": ["util", "math"]
 }]
